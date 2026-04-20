@@ -1,5 +1,43 @@
 # Guía de uso
 
+## 0. Usar los datos ya descargados (sin ejecutar el scraper)
+
+Este repositorio ya trae las capas descargadas en [`data/`](../data/),
+almacenadas vía **Git LFS**. Para obtenerlas:
+
+```bash
+git clone https://github.com/iChocko/idep_peru.git
+cd idep_peru
+git lfs pull       # descarga los binarios grandes (gpkg, geojson)
+```
+
+Ejemplos de consumo:
+
+```python
+# Python / GeoPandas
+import geopandas as gpd
+volcanes = gpd.read_file("data/datos_geoespaciales/peru_500k/3_volcan/features.gpkg")
+print(volcanes.head())
+```
+
+```r
+# R / sf
+library(sf)
+volcanes <- st_read("data/datos_geoespaciales/peru_500k/3_volcan/features.gpkg")
+plot(volcanes)
+```
+
+```bash
+# DuckDB + spatial extension
+duckdb -c "INSTALL spatial; LOAD spatial; \
+           SELECT COUNT(*) FROM ST_Read('data/datos_geoespaciales/peru_500k/3_volcan/features.gpkg');"
+```
+
+Para **actualizar las capas desde el API** en vivo, sigue usando la CLI
+como se describe abajo.
+
+---
+
 Todos los ejemplos asumen que instalaste el proyecto con `uv sync --extra dev`
 o `pip install -e ".[dev]"`. Reemplaza `uv run` por nada si ya tienes el
 `.venv` activado.
@@ -76,17 +114,44 @@ Emite:
 [dry-run] DATOS_GEOESPACIALES/PERÚ_500K layer=3 → ./data/datos_geoespaciales/peru_500k/3_volcan
 ```
 
-## 6. Incluir Shapefile y guardar respuestas crudas
+## 6. Formatos soportados
 
 ```bash
 uv run idep-scraper pull \
     --folder DATOS_GEOESPACIALES --service "PERÚ_500K" --layer-id 3 \
-    --format geojson,gpkg,shp \
+    --format geojson,gpkg,shp,csv,fgb \
     --keep-raw
 ```
 
-Si `ogr2ogr` no está en `PATH`, Shapefile se omite con un *warning*; el
-resto continúa.
+| Formato   | Flag    | Uso recomendado                                         |
+| --------- | ------- | ------------------------------------------------------- |
+| GeoJSON   | `geojson` | Web, APIs, Leaflet/MapLibre, commits Git-friendly.   |
+| GeoPackage| `gpkg`    | QGIS, ArcGIS, GeoPandas, DuckDB spatial, GDAL.       |
+| Shapefile | `shp`     | Compatibilidad con software GIS legacy.              |
+| CSV       | `csv`     | Hojas de cálculo, data science (geometría como WKT). |
+| FlatGeobuf| `fgb`     | Streaming en web, spatial-indexed, moderno.          |
+
+Shapefile se escribe con el driver `ESRI Shapefile` embebido en `pyogrio`
+(no requiere `ogr2ogr` externo). Si tu build de `pyogrio` no lo incluye,
+la CLI omite Shapefile con un *warning* y continúa con los demás formatos.
+
+## 6b. Saltar capas enormes (`--max-features`)
+
+Las capas del IGN/IDEP pueden ir desde 12 features (volcanes) hasta
+cientos de miles (IDER_AMAZONICOS, centros poblados). Para cortar las
+más grandes sin abortar, usa:
+
+```bash
+uv run idep-scraper pull \
+    --folder DATOS_GEOESPACIALES \
+    --format geojson,gpkg \
+    --max-features 20000 \
+    --out ./data
+```
+
+Las capas con más de 20 000 *features* se marcan como
+`skipped-too-large` en el `state.sqlite` y el catálogo. Para traerlas,
+re-ejecuta sin el *flag* y con más espacio en disco.
 
 ## 7. Reanudar una corrida interrumpida
 

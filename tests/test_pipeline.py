@@ -89,3 +89,31 @@ def test_pull_layer_dry_run_no_writes(tmp_path, httpx_mock, peru500k_layer3_payl
     assert result.dry_run
     assert not result.paths.geojson.exists()
     assert not list(Path(tmp_path).rglob("features.geojson"))
+
+
+def test_pull_layer_respects_max_features(tmp_path, httpx_mock, peru500k_layer3_payload):
+    httpx_mock.add_response(url=f"{SVC_URL}/3?f=json", json=peru500k_layer3_payload)
+    httpx_mock.add_response(
+        url=re.compile(r".*/FeatureServer/3/query\?.*returnCountOnly=true.*"),
+        json={"count": 25000},
+    )
+    config = ScraperConfig(
+        base_url=BASE,
+        rate=1000.0,
+        out_dir=tmp_path,
+        state_path=tmp_path / "state.sqlite",
+        max_features=20_000,
+    )
+    with IdepClient(config) as client, StateStore(config.state_path) as state:
+        result = pull_layer(
+            client,
+            _svc(),
+            3,
+            formats=["geojson", "gpkg"],
+            config=config,
+            state=state,
+        )
+    assert result.skipped
+    assert result.feature_count == 25000
+    assert "skipped-too-large" in result.pagination_strategy
+    assert not result.paths.geojson.exists()

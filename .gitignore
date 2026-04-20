@@ -1,6 +1,6 @@
-# Datos descargados: jamás se commitean
-data/
-!data/.gitkeep
+# Datos descargados: SÍ se commitean en este repo (ver NOTICE.md).
+# Sólo excluimos subproductos auxiliares de auditoría.
+data/**/_raw/
 
 # Estado de reanudación
 state.sqlite
@@ -8,8 +8,8 @@ state.sqlite
 *.lock
 !uv.lock
 
-# Catálogos generados
-catalog.json
+# Catálogos generados: SÍ se commitean como inventario del repo.
+# catalog.json
 
 # Python
 __pycache__/

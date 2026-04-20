@@ -125,7 +125,7 @@ def cmd_pull(
     fmt: str = typer.Option(
         "geojson,gpkg",
         "--format",
-        help="Formatos coma-separados: geojson,gpkg,shp.",
+        help="Formatos coma-separados: geojson, gpkg, shp, csv, fgb.",
     ),
     out: Path = typer.Option(Path("./data"), "--out", help="Directorio raíz de salida."),
     max_workers: int = typer.Option(4, "--max-workers", help="Paralelismo por capa (reservado)."),
@@ -144,6 +144,11 @@ def cmd_pull(
     service_type: str = typer.Option(
         "FeatureServer", "--service-type", help="Tipo de servicio a usar."
     ),
+    max_features: int | None = typer.Option(
+        None,
+        "--max-features",
+        help="Si se indica, omite capas con más de N features (reporta skipped-too-large).",
+    ),
 ) -> None:
     """Descarga capas según filtros. Si no se pasa ``--service`` recorre la carpeta completa."""
     console.print(f"[dim]{ATTRIBUTION}[/dim]")
@@ -152,6 +157,7 @@ def cmd_pull(
         concurrency=max_workers,
         out_dir=out,
         state_path=state_path,
+        max_features=max_features,
         force=force,
         dry_run=dry_run,
         keep_raw=keep_raw,

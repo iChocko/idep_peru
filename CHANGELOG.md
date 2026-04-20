@@ -7,6 +7,20 @@ y este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Añadido
+- Flag `--max-features N` para omitir capas con más de N *features* y
+  mantener el tamaño del repositorio bajo control.
+- Exportadores a **Shapefile** (vía `pyogrio`, sin depender de
+  `ogr2ogr` externo), **CSV** (geometría como WKT) y **FlatGeobuf**.
+- Snapshot de las capas del IGN/IDEP en [`data/`](data/), almacenado
+  vía **Git LFS** y listo para consumirse con `git lfs pull`.
+- `data/README.md` con el inventario por carpeta y estado de cada capa
+  (incluida / omitida).
+
+### Cambiado
+- El repositorio ahora **redistribuye** los datos descargados con
+  atribución clara al IGN/IDEP (ver `NOTICE.md`).
+
 ## [0.1.0] — 2026-04-20
 
 ### Añadido

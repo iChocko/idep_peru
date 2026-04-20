@@ -9,7 +9,7 @@ description = "Descargador masivo y organizado de capas geoespaciales publicadas
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "<TU_NOMBRE>" }]
+authors = [{ name = "José Luis", email = "iChocko@users.noreply.github.com" }]
 keywords = [
     "gis",
     "arcgis",

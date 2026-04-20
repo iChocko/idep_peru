@@ -36,6 +36,8 @@ class LayerPaths:
     geojson: Path
     gpkg: Path
     shp: Path
+    csv: Path
+    fgb: Path
     metadata: Path
     raw_dir: Path
 
@@ -52,6 +54,8 @@ class LayerPaths:
             geojson=root / "features.geojson",
             gpkg=root / "features.gpkg",
             shp=root / "features.shp",
+            csv=root / "features.csv",
+            fgb=root / "features.fgb",
             metadata=root / "metadata.json",
             raw_dir=root / "_raw",
         )
@@ -117,6 +121,8 @@ def build_metadata(
                 "geojson": paths.geojson.name if "geojson" in formats else None,
                 "gpkg": paths.gpkg.name if "gpkg" in formats else None,
                 "shapefile": paths.shp.name if "shp" in formats else None,
+                "csv": paths.csv.name if "csv" in formats else None,
+                "flatgeobuf": paths.fgb.name if "fgb" in formats else None,
                 "raw_dir": paths.raw_dir.name,
             },
         },

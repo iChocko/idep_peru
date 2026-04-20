@@ -13,6 +13,8 @@ from .client import IdepClient
 from .config import ScraperConfig
 from .discovery import describe_layer
 from .exporters import (
+    CSVExporter,
+    FlatGeobufExporter,
     GeoJSONExporter,
     GeoPackageExporter,
     ShapefileExporter,
@@ -32,7 +34,7 @@ from .state import StateStore
 
 logger = get_logger(__name__)
 
-SUPPORTED_FORMATS = ("geojson", "gpkg", "shp")
+SUPPORTED_FORMATS = ("geojson", "gpkg", "shp", "csv", "fgb")
 
 
 @dataclass(slots=True)
@@ -158,6 +160,28 @@ def pull_layer(
             page_size=config.page_size,
             fmt="geojson",
         )
+        if (
+            config.max_features is not None
+            and expected is not None
+            and expected > config.max_features
+        ):
+            msg = (
+                f"Capa con {expected} features excede --max-features"
+                f" ({config.max_features}); se omite"
+            )
+            logger.warning(msg)
+            if state is not None and job_id > 0:
+                state.mark_failed(job_id, error=msg)
+            return PullResult(
+                service=service,
+                layer=layer,
+                paths=paths,
+                feature_count=expected,
+                pagination_strategy=f"{strategy}:skipped-too-large",
+                formats=formats_list,
+                skipped=True,
+                warnings=[msg],
+            )
         raw_sink = _raw_sink_factory(paths.raw_dir) if config.keep_raw else None
         geojson_exporter = GeoJSONExporter(paths.geojson, crs=f"EPSG:{config.out_sr}")
         feature_count = _write_with_fallback(
@@ -182,9 +206,13 @@ def pull_layer(
                     warnings.append(str(exc))
                     logger.warning(str(exc))
             else:
-                msg = "ogr2ogr no disponible: se omite Shapefile"
+                msg = "driver Shapefile no disponible: se omite"
                 warnings.append(msg)
                 logger.warning(msg)
+        if "csv" in formats_list:
+            CSVExporter(paths.csv).write_from_geojson(paths.geojson)
+        if "fgb" in formats_list:
+            FlatGeobufExporter(paths.fgb).write_from_geojson(paths.geojson)
 
         metadata = build_metadata(
             service=service,

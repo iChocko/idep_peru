@@ -74,6 +74,7 @@ class ScraperConfig:
     force: bool = False
     dry_run: bool = False
     keep_raw: bool = False
+    max_features: int | None = None
 
     @property
     def rest_url(self) -> str:
