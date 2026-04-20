@@ -6,6 +6,7 @@ data/
 state.sqlite
 *.partial
 *.lock
+!uv.lock
 
 # Catálogos generados
 catalog.json
@@ -30,7 +31,7 @@ env/
 ENV/
 
 # uv / pip
-# uv.lock SÍ se commitea (reproducibilidad). pip-log.txt no.
+# pip-log.txt no se commitea (uv.lock SÍ).
 pip-log.txt
 pip-delete-this-directory.txt
 
