@@ -1,0 +1,129 @@
+# idep-peru-scraper
+
+[![CI](https://github.com/iChocko/idep_peru/actions/workflows/ci.yml/badge.svg)](https://github.com/iChocko/idep_peru/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](https://www.python.org/)
+
+Descargador masivo, organizado y estructurado de **todas las capas
+geoespaciales** publicadas por el geovisor **IDEP** del Instituto Geográfico
+Nacional del Perú (IGN). `idep-peru-scraper` recorre el directorio REST del
+geoportal, enumera `FeatureServer`s y guarda las capas en **GeoJSON** y
+**GeoPackage**, conservando el CRS original y un `metadata.json` de auditoría
+por cada capa.
+
+> **Proyecto personal de código abierto, sin afiliación con el IGN ni con
+> el IDEP.** Esta herramienta sólo consume APIs públicas y no redistribuye
+> los datos.
+
+## Créditos y fuente oficial
+
+> Los datos son propiedad del **Instituto Geográfico Nacional del Perú (IGN)**
+> y se distribuyen a través de la **Infraestructura de Datos Espaciales del
+> Perú (IDEP)**. Este repositorio es solo una herramienta cliente para
+> consumir sus APIs públicas.
+
+Enlaces oficiales:
+
+- IDEP — <https://www.idep.gob.pe/>
+- Geovisor Gobierno Nacional — <https://www.idep.gob.pe/geovisor/GobiernoNacional/>
+- Directorio de servicios REST — <https://www.idep.gob.pe/geoportal/rest/services>
+- IGN — <https://www.ign.gob.pe/>
+
+## Instalación
+
+### Con [`uv`](https://docs.astral.sh/uv/) (recomendado)
+
+```bash
+git clone https://github.com/iChocko/idep_peru.git
+cd idep_peru
+uv sync --extra dev
+```
+
+### Con `pip`
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
+## Uso rápido
+
+```bash
+# 1) Descubrir el catálogo completo
+uv run idep-scraper discover --out catalog.json
+
+# 2) Descargar una capa específica en GeoJSON y GeoPackage
+uv run idep-scraper pull \
+    --folder DATOS_GEOESPACIALES \
+    --service "PERÚ_500K" \
+    --layer-id 3 \
+    --format geojson,gpkg \
+    --out ./data
+
+# 3) Ver primero el plan sin bajar nada
+uv run idep-scraper pull --folder DATOS_GEOESPACIALES --dry-run
+```
+
+Más ejemplos y todos los *flags* disponibles en [`docs/USAGE.md`](docs/USAGE.md).
+
+## Estructura de salida
+
+Los datos se guardan bajo `./data/` con esta jerarquía:
+
+```
+data/
+└── <folder>/
+    └── <service_name>/
+        └── <layer_id>_<slug_layer_name>/
+            ├── features.geojson
+            ├── features.gpkg
+            ├── metadata.json
+            └── _raw/            # opcional con --keep-raw
+```
+
+`slug_layer_name` es snake_case ASCII. La ruta original (con tildes) se
+preserva en `metadata.json` bajo el campo `source_url`.
+
+## Limitaciones conocidas
+
+- `maxRecordCount` de cada FeatureServer es típicamente **1000**. Se pagina
+  automáticamente por `resultOffset` y, si se detecta `exceededTransferLimit`
+  persistente o volumen mayor a 50 k *features*, por rangos de `OBJECTID`.
+- **WFS está deshabilitado** en el geoportal (responde 400). Sólo se
+  implementa descubrimiento informativo de los WMS.
+- Algunos nombres de servicios contienen **tildes** (`PERÚ_500K`, `LÍMITES`,
+  `MI_PERÚ1K`): la herramienta hace URL-encode automático, pero si los
+  escribes en la CLI, recuerda entrecomillarlos.
+- Los **GPServers asincrónicos** (`ExtractPERU100K`, `ExtractDEMPERU12Task`)
+  no están implementados por defecto en v0.1.0.
+- Exportación a **Shapefile** requiere `GDAL`/`ogr2ogr` en `PATH`; si no está,
+  se omite con *warning*.
+- La herramienta respeta un máximo de **5 req/s por host**. No incluye ni
+  incluirá técnicas de *bypass* de *rate limits*.
+
+## Licencia
+
+El **código** de este repositorio se publica bajo la licencia [MIT](LICENSE).
+
+Los **datos** descargados con esta herramienta son propiedad del IGN/IDEP
+y **no se redistribuyen** desde este repositorio. Revisa los términos de
+uso en <https://www.idep.gob.pe/> antes de redistribuirlos.
+
+Detalles completos en [`NOTICE.md`](NOTICE.md).
+
+## Roadmap
+
+- [ ] Soporte al **GPServer** `ExtractPERU100K/ExtractDataTask` (jobs
+      asincrónicos con *polling*).
+- [ ] Soporte al **GPServer** `ExtractDEMPERU12Task` para MDT por AOI.
+- [ ] Export a **GeoParquet** con `geoarrow` para datasets grandes.
+- [ ] Publicación en **PyPI** (`pip install idep-peru-scraper`).
+- [ ] Modo `watch` que detecte capas nuevas o cambios de esquema.
+- [ ] Conector opcional a **STAC** para catalogar imágenes satelitales del
+      folder `IMAGENES`.
+
+## Contribuir
+
+Ver [CONTRIBUTING.md](CONTRIBUTING.md) y el
+[Código de Conducta](CODE_OF_CONDUCT.md).
