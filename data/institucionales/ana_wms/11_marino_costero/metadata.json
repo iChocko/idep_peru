@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:45:38.458486+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/ANA_WMS",
+    "service_short_name": "ANA_WMS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer",
+    "layer_id": 11,
+    "layer_name": "Marino Costero",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer/11",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer/11",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -9424971.00825628,
+      "ymin": -2296554.602177822,
+      "xmax": -7834430.598827051,
+      "ymax": -377827.0386724507,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 148923141.92838538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Id",
+        "type": "esriFieldTypeDouble",
+        "alias": "Id",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODIGO",
+        "type": "esriFieldTypeString",
+        "alias": "CODIGO",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CATEGORIA",
+        "type": "esriFieldTypeString",
+        "alias": "CATEGORIA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SUBCATEG_",
+        "type": "esriFieldTypeString",
+        "alias": "SUBCATEG_",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DPTO",
+        "type": "esriFieldTypeString",
+        "alias": "DPTO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AREA_KM2",
+        "type": "esriFieldTypeDouble",
+        "alias": "AREA_KM2",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ALBERS",
+        "type": "esriFieldTypeDouble",
+        "alias": "ALBERS",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COLOR",
+        "type": "esriFieldTypeString",
+        "alias": "COLOR",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FRANJA",
+        "type": "esriFieldTypeString",
+        "alias": "FRANJA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LongW_mn",
+        "type": "esriFieldTypeString",
+        "alias": "LongW_mn",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LatS_mn",
+        "type": "esriFieldTypeString",
+        "alias": "LatS_mn",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LongW_mx",
+        "type": "esriFieldTypeString",
+        "alias": "LongW_mx",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LatS_mx",
+        "type": "esriFieldTypeString",
+        "alias": "LatS_mx",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESPECIES",
+        "type": "esriFieldTypeString",
+        "alias": "ESPECIES",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DESCRIP_",
+        "type": "esriFieldTypeString",
+        "alias": "DESCRIP_",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_STAr",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape_STAr",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_STLe",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape_STLe",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 133,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

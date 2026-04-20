@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:31:42.234109+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERU",
+    "service_short_name": "PERU",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "LAGO TITICACA",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.03584305599998,
+      "ymin": -16.598958399999958,
+      "xmax": -68.58957611099999,
+      "ymax": -15.233146666999971,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "RASGO_PRIN",
+        "type": "esriFieldTypeString",
+        "alias": "RASGO_PRIN",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RASGO_SECU",
+        "type": "esriFieldTypeString",
+        "alias": "RASGO_SECU",
+        "length": 15,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBRE",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DISTRITO",
+        "type": "esriFieldTypeString",
+        "alias": "DISTRITO",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROVINCIA",
+        "type": "esriFieldTypeString",
+        "alias": "PROVINCIA",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DPTO",
+        "type": "esriFieldTypeString",
+        "alias": "DPTO",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CUENCA",
+        "type": "esriFieldTypeString",
+        "alias": "CUENCA",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LONGITUD",
+        "type": "esriFieldTypeDouble",
+        "alias": "LONGITUD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LATITUD",
+        "type": "esriFieldTypeDouble",
+        "alias": "LATITUD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ALTITUD",
+        "type": "esriFieldTypeInteger",
+        "alias": "ALTITUD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PERIMETRO",
+        "type": "esriFieldTypeDouble",
+        "alias": "PERIMETRO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SIGNACIONAL_DBO_LAGO_TITICA_13",
+        "type": "esriFieldTypeDouble",
+        "alias": "AREA",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CCPP_BENEF",
+        "type": "esriFieldTypeString",
+        "alias": "CCPP_BENEF",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_STArea__",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Shape_STLength__",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 1,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

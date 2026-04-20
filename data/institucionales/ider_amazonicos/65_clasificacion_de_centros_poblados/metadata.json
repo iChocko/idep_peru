@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:57:45.001784+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 65,
+    "layer_name": "Clasificacion de centros poblados",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/65",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/65",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -75.79565790199996,
+      "ymin": -11.351790937999965,
+      "xmax": -70.50825558699995,
+      "ymax": -7.761198064999974,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeDouble",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codcar",
+        "type": "esriFieldTypeString",
+        "alias": "codcar",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "infobj",
+        "type": "esriFieldTypeString",
+        "alias": "infobj",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecreg",
+        "type": "esriFieldTypeDate",
+        "alias": "fecreg",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autoreg",
+        "type": "esriFieldTypeString",
+        "alias": "autoreg",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "proreg",
+        "type": "esriFieldTypeString",
+        "alias": "proreg",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecmod",
+        "type": "esriFieldTypeDate",
+        "alias": "fecmod",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autormod",
+        "type": "esriFieldTypeString",
+        "alias": "autormod",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codepsg",
+        "type": "esriFieldTypeDouble",
+        "alias": "codepsg",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codpob",
+        "type": "esriFieldTypeDouble",
+        "alias": "codpob",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codubipob",
+        "type": "esriFieldTypeString",
+        "alias": "codubipob",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombre",
+        "type": "esriFieldTypeString",
+        "alias": "nombre",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "clasific",
+        "type": "esriFieldTypeDouble",
+        "alias": "clasific",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "norma",
+        "type": "esriFieldTypeString",
+        "alias": "norma",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecnorma",
+        "type": "esriFieldTypeDate",
+        "alias": "fecnorma",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "poblacion",
+        "type": "esriFieldTypeDouble",
+        "alias": "poblacion",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "altitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "altitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "este",
+        "type": "esriFieldTypeDouble",
+        "alias": "este",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "norte",
+        "type": "esriFieldTypeDouble",
+        "alias": "norte",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "long",
+        "type": "esriFieldTypeDouble",
+        "alias": "long",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "latitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "latitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipoubica",
+        "type": "esriFieldTypeDouble",
+        "alias": "tipoubica",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "refer",
+        "type": "esriFieldTypeString",
+        "alias": "refer",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "peligros",
+        "type": "esriFieldTypeDouble",
+        "alias": "peligros",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "plano",
+        "type": "esriFieldTypeDouble",
+        "alias": "plano",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fnteplan",
+        "type": "esriFieldTypeString",
+        "alias": "fnteplan",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codubig",
+        "type": "esriFieldTypeDouble",
+        "alias": "codubig",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "globalid",
+        "type": "esriFieldTypeString",
+        "alias": "globalid",
+        "length": 38,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "observa",
+        "type": "esriFieldTypeString",
+        "alias": "observa",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "oritex",
+        "type": "esriFieldTypeString",
+        "alias": "oritex",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 907,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

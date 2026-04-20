@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:31:15.869986+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERU_1k",
+    "service_short_name": "PERU_1k",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer",
+    "layer_id": 31,
+    "layer_name": "CAMPO DEPORTIVO GRASS",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/31",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/31",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.02508334499998,
+      "ymin": -15.84072374599998,
+      "xmax": -70.02499999899999,
+      "ymax": -15.840479586999948,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "PROYECTOS_ESPECIALES_DBO_AREAS_",
+        "type": "esriFieldTypeString",
+        "alias": "PROYECTOS_ESPECIALES.DBO.AREAS_EDIFICADAS_ACCIDENTES_CULTURALES_MISCELANEOS_CAMPO_DEPORTIVO_GRASS.Entity",
+        "length": 16,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Elevation",
+        "type": "esriFieldTypeDouble",
+        "alias": "Elevation",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "FID_",
+        "type": "esriFieldTypeInteger",
+        "alias": "FID_",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Layer",
+        "type": "esriFieldTypeString",
+        "alias": "Layer",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Color",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "Color",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Linetype",
+        "type": "esriFieldTypeString",
+        "alias": "Linetype",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LineWt",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "LineWt",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RefName",
+        "type": "esriFieldTypeString",
+        "alias": "RefName",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 1,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

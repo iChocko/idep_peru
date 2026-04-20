@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:31:57.833658+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERÚ_500K",
+    "service_short_name": "PERÚ_500K",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer",
+    "layer_id": 14,
+    "layer_name": "Restos Arqueológicos",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer/14",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer/14",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 4000000.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -80.81293473599999,
+      "ymin": -15.600809469999945,
+      "xmax": -70.37547970199995,
+      "ymax": -5.137858213999948,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "COD_FACC",
+        "type": "esriFieldTypeString",
+        "alias": "COD_FACC",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_IGN",
+        "type": "esriFieldTypeString",
+        "alias": "COD_IGN",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBRE",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RASGO_PRIN",
+        "type": "esriFieldTypeString",
+        "alias": "RASGO_PRIN",
+        "length": 70,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DEP",
+        "type": "esriFieldTypeString",
+        "alias": "DEP",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROV",
+        "type": "esriFieldTypeString",
+        "alias": "PROV",
+        "length": 45,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "X_COORD",
+        "type": "esriFieldTypeDouble",
+        "alias": "X_COORD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Y_COORD",
+        "type": "esriFieldTypeDouble",
+        "alias": "Y_COORD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 283,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

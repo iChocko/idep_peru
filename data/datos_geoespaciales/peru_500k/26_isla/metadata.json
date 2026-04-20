@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:38:11.052347+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERÚ_500K",
+    "service_short_name": "PERÚ_500K",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer",
+    "layer_id": 26,
+    "layer_name": "Isla",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer/26",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer/26",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.21106380499998,
+      "ymin": -16.721445064999955,
+      "xmax": -68.60503173099994,
+      "ymax": -0.0181300489999785,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Cod_FACC",
+        "type": "esriFieldTypeString",
+        "alias": "Cod_FACC",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Cod_IGN",
+        "type": "esriFieldTypeString",
+        "alias": "Cod_IGN",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Rasgo_Prin",
+        "type": "esriFieldTypeString",
+        "alias": "Rasgo_Prin",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Rasgo_Secu",
+        "type": "esriFieldTypeString",
+        "alias": "Rasgo_Secu",
+        "length": 15,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Nombre",
+        "type": "esriFieldTypeString",
+        "alias": "Nombre",
+        "length": 40,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_STArea__",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Shape_STLength__",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 4145,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

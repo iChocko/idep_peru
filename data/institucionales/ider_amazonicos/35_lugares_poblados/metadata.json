@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:53:06.515884+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 35,
+    "layer_name": "Lugares Poblados",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/35",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/35",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryMultipoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -71.91031553099998,
+      "ymin": -13.186297041999978,
+      "xmax": -68.65943993399998,
+      "ymax": -10.94503323899994,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "este",
+        "type": "esriFieldTypeDouble",
+        "alias": "este",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "norte",
+        "type": "esriFieldTypeDouble",
+        "alias": "norte",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "longitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "longitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "latitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "latitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codigo",
+        "type": "esriFieldTypeString",
+        "alias": "codigo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "objeto",
+        "type": "esriFieldTypeString",
+        "alias": "objeto",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo",
+        "type": "esriFieldTypeString",
+        "alias": "tipo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombre",
+        "type": "esriFieldTypeString",
+        "alias": "nombre",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ubigeo",
+        "type": "esriFieldTypeString",
+        "alias": "ubigeo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "habitantes",
+        "type": "esriFieldTypeInteger",
+        "alias": "habitantes",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "informacio",
+        "type": "esriFieldTypeString",
+        "alias": "informacio",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_regi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_regi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsabl",
+        "type": "esriFieldTypeString",
+        "alias": "responsabl",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "procedimie",
+        "type": "esriFieldTypeString",
+        "alias": "procedimie",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_modi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_modi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsa_1",
+        "type": "esriFieldTypeString",
+        "alias": "responsa_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "carta_naci",
+        "type": "esriFieldTypeString",
+        "alias": "carta_naci",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "categoria",
+        "type": "esriFieldTypeString",
+        "alias": "categoria",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zona_utm",
+        "type": "esriFieldTypeString",
+        "alias": "zona_utm",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "clasificac",
+        "type": "esriFieldTypeString",
+        "alias": "clasificac",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "municipali",
+        "type": "esriFieldTypeString",
+        "alias": "municipali",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 240,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:53:07.503425+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 36,
+    "layer_name": "Infraestructura Aeroportuaria",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/36",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/36",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryMultipoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.89029722099997,
+      "ymin": -13.097892674999969,
+      "xmax": -69.22842691399995,
+      "ymax": -10.980373933999942,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "longitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "longitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "latitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "latitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "altitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "altitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codigo",
+        "type": "esriFieldTypeString",
+        "alias": "codigo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombre",
+        "type": "esriFieldTypeString",
+        "alias": "nombre",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo",
+        "type": "esriFieldTypeString",
+        "alias": "tipo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_regi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_regi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsabl",
+        "type": "esriFieldTypeString",
+        "alias": "responsabl",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "procedimie",
+        "type": "esriFieldTypeString",
+        "alias": "procedimie",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_modi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_modi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsa_1",
+        "type": "esriFieldTypeString",
+        "alias": "responsa_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "titular",
+        "type": "esriFieldTypeString",
+        "alias": "titular",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_titul",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_titul",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "uso",
+        "type": "esriFieldTypeString",
+        "alias": "uso",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "escala_ser",
+        "type": "esriFieldTypeString",
+        "alias": "escala_ser",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "estado_act",
+        "type": "esriFieldTypeString",
+        "alias": "estado_act",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "dimensione",
+        "type": "esriFieldTypeString",
+        "alias": "dimensione",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autorizaci",
+        "type": "esriFieldTypeString",
+        "alias": "autorizaci",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 7,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

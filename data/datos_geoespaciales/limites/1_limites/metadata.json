@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:28:21.851475+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/LÍMITES",
+    "service_short_name": "LÍMITES",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/L%C3%8DMITES/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "Límites",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/L%C3%8DMITES/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/L%C3%8DMITES/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolyline",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.20210422899999,
+      "ymin": -18.350668693999978,
+      "xmax": -68.96949376699996,
+      "ymax": -0.6514117329999749,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "CODIGO",
+        "type": "esriFieldTypeString",
+        "alias": "CODIGO",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIPO_LÍMI",
+        "type": "esriFieldTypeString",
+        "alias": "TIPO_LÍMI",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LEY",
+        "type": "esriFieldTypeString",
+        "alias": "LEY",
+        "length": 80,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECHA",
+        "type": "esriFieldTypeDate",
+        "alias": "FECHA",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NIVEL_LÍM",
+        "type": "esriFieldTypeString",
+        "alias": "NIVEL_LÍM",
+        "length": 40,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COLINDANCI",
+        "type": "esriFieldTypeString",
+        "alias": "COLINDANCI",
+        "length": 80,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CARTOGRAF",
+        "type": "esriFieldTypeString",
+        "alias": "CARTOGRAF",
+        "length": 200,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 1241,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

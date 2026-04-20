@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:48:26.908381+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 4,
+    "layer_name": "Cuerpos de Agua",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/4",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/4",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -78.87376948299999,
+      "ymin": -6.93616994599995,
+      "xmax": -77.42479275399995,
+      "ymax": -5.033419074999927,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "CODOBJ",
+        "type": "esriFieldTypeDouble",
+        "alias": "CODOBJ",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SHAPE_Leng",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE_Leng",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "NOMOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FUENTE",
+        "type": "esriFieldTypeString",
+        "alias": "FUENTE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECREG",
+        "type": "esriFieldTypeString",
+        "alias": "FECREG",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESREG",
+        "type": "esriFieldTypeString",
+        "alias": "RESREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROREG",
+        "type": "esriFieldTypeString",
+        "alias": "PROREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECMOD",
+        "type": "esriFieldTypeString",
+        "alias": "FECMOD",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESMOD",
+        "type": "esriFieldTypeString",
+        "alias": "RESMOD",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CUETYP",
+        "type": "esriFieldTypeInteger",
+        "alias": "CUETYP",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESTADO",
+        "type": "esriFieldTypeInteger",
+        "alias": "ESTADO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "d_NOMDEP",
+        "type": "esriFieldTypeString",
+        "alias": "d_NOMDEP",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "d_CUETYP",
+        "type": "esriFieldTypeString",
+        "alias": "d_CUETYP",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 58,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

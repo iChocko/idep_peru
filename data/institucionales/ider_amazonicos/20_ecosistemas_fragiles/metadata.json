@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:51:46.846960+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 20,
+    "layer_name": "Ecosistemas Frágiles",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/20",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/20",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -77.76094365499995,
+      "ymin": -8.515571207999926,
+      "xmax": -75.76637419499997,
+      "ymax": -5.737852823999958,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeDouble",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "supaha",
+        "type": "esriFieldTypeDouble",
+        "alias": "supaha",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "altmax",
+        "type": "esriFieldTypeDouble",
+        "alias": "altmax",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "altmin",
+        "type": "esriFieldTypeDouble",
+        "alias": "altmin",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "coores",
+        "type": "esriFieldTypeDouble",
+        "alias": "coores",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "coorno",
+        "type": "esriFieldTypeDouble",
+        "alias": "coorno",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "docreg",
+        "type": "esriFieldTypeString",
+        "alias": "docreg",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecreg",
+        "type": "esriFieldTypeString",
+        "alias": "fecreg",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "observ",
+        "type": "esriFieldTypeString",
+        "alias": "observ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zonutm",
+        "type": "esriFieldTypeInteger",
+        "alias": "zonutm",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "origen",
+        "type": "esriFieldTypeInteger",
+        "alias": "origen",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codef",
+        "type": "esriFieldTypeString",
+        "alias": "codef",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomef",
+        "type": "esriFieldTypeString",
+        "alias": "nomef",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomdis",
+        "type": "esriFieldTypeString",
+        "alias": "nomdis",
+        "length": 6,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nompro",
+        "type": "esriFieldTypeString",
+        "alias": "nompro",
+        "length": 4,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomdep",
+        "type": "esriFieldTypeString",
+        "alias": "nomdep",
+        "length": 2,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomloc",
+        "type": "esriFieldTypeString",
+        "alias": "nomloc",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "created_us",
+        "type": "esriFieldTypeString",
+        "alias": "created_us",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "created_da",
+        "type": "esriFieldTypeString",
+        "alias": "created_da",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "last_edite",
+        "type": "esriFieldTypeString",
+        "alias": "last_edite",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "last_edi_1",
+        "type": "esriFieldTypeString",
+        "alias": "last_edi_1",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 28,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

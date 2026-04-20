@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:54:28.581785+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 42,
+    "layer_name": "ZEE",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/42",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/42",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -72.40856814599994,
+      "ymin": -13.332656558999929,
+      "xmax": -68.65148884699994,
+      "ymax": -9.906905397999935,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "hectareas",
+        "type": "esriFieldTypeDouble",
+        "alias": "hectareas",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "perimetro",
+        "type": "esriFieldTypeDouble",
+        "alias": "perimetro",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codigo_zee",
+        "type": "esriFieldTypeInteger",
+        "alias": "codigo_zee",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zee",
+        "type": "esriFieldTypeString",
+        "alias": "zee",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zee_zonas",
+        "type": "esriFieldTypeString",
+        "alias": "zee_zonas",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zee_grande",
+        "type": "esriFieldTypeString",
+        "alias": "zee_grande",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "agricultur",
+        "type": "esriFieldTypeString",
+        "alias": "agricultur",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "agricult_1",
+        "type": "esriFieldTypeString",
+        "alias": "agricult_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ganaderia",
+        "type": "esriFieldTypeString",
+        "alias": "ganaderia",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "extraccion",
+        "type": "esriFieldTypeString",
+        "alias": "extraccion",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "extracci_1",
+        "type": "esriFieldTypeString",
+        "alias": "extracci_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "agroforest",
+        "type": "esriFieldTypeString",
+        "alias": "agroforest",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "agrosilvop",
+        "type": "esriFieldTypeString",
+        "alias": "agrosilvop",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "castaña",
+        "type": "esriFieldTypeString",
+        "alias": "castaña",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "shiringa",
+        "type": "esriFieldTypeString",
+        "alias": "shiringa",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "pesca_arte",
+        "type": "esriFieldTypeString",
+        "alias": "pesca_arte",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "pesca_come",
+        "type": "esriFieldTypeString",
+        "alias": "pesca_come",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "pisciultur",
+        "type": "esriFieldTypeString",
+        "alias": "pisciultur",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "turismo",
+        "type": "esriFieldTypeString",
+        "alias": "turismo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "mineria",
+        "type": "esriFieldTypeString",
+        "alias": "mineria",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "conservaci",
+        "type": "esriFieldTypeString",
+        "alias": "conservaci",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "reforestac",
+        "type": "esriFieldTypeString",
+        "alias": "reforestac",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "caza_artes",
+        "type": "esriFieldTypeString",
+        "alias": "caza_artes",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "invertigac",
+        "type": "esriFieldTypeString",
+        "alias": "invertigac",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "infraestru",
+        "type": "esriFieldTypeString",
+        "alias": "infraestru",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "infraest_1",
+        "type": "esriFieldTypeString",
+        "alias": "infraest_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "actividad_",
+        "type": "esriFieldTypeString",
+        "alias": "actividad_",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 3599,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

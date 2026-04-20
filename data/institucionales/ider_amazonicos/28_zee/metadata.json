@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:52:43.807318+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 28,
+    "layer_name": "ZEE",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/28",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/28",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -77.77948255599995,
+      "ymin": -8.785438130999978,
+      "xmax": -75.46967761699995,
+      "ymax": -5.406166046999942,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeDouble",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zeecode",
+        "type": "esriFieldTypeDouble",
+        "alias": "zeecode",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ha",
+        "type": "esriFieldTypeDouble",
+        "alias": "ha",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "porcent",
+        "type": "esriFieldTypeDouble",
+        "alias": "porcent",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_area_sh",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()st_area(sh",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_length_",
+        "type": "esriFieldTypeDouble",
+        "alias": "st_length(",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zee",
+        "type": "esriFieldTypeString",
+        "alias": "zee",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "zona",
+        "type": "esriFieldTypeString",
+        "alias": "zona",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "g_zona",
+        "type": "esriFieldTypeString",
+        "alias": "g_zona",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 2426,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

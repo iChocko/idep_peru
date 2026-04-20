@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T16:02:49.952637+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/INDECI_FONDES",
+    "service_short_name": "INDECI_FONDES",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/INDECI_FONDES/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "SEGUIMIENTO FONDES",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/INDECI_FONDES/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/INDECI_FONDES/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 2000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -80.65999999999997,
+      "ymin": -17.99599999999998,
+      "xmax": -69.63699999999994,
+      "ymax": -3.9799999999999613,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "ACTA",
+        "type": "esriFieldTypeString",
+        "alias": "ACTA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PLIEGO_UNI",
+        "type": "esriFieldTypeString",
+        "alias": "PLIEGO_UNI",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIPO_INVER",
+        "type": "esriFieldTypeString",
+        "alias": "TIPO_INVER",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CUI",
+        "type": "esriFieldTypeDouble",
+        "alias": "CUI",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DENOMINACI",
+        "type": "esriFieldTypeString",
+        "alias": "DENOMINACI",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "MONTO_SOLE",
+        "type": "esriFieldTypeString",
+        "alias": "MONTO_SOLE",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NORMA_LEGA",
+        "type": "esriFieldTypeString",
+        "alias": "NORMA_LEGA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FINANCIAMI",
+        "type": "esriFieldTypeString",
+        "alias": "FINANCIAMI",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INICIO",
+        "type": "esriFieldTypeString",
+        "alias": "INICIO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FIN",
+        "type": "esriFieldTypeString",
+        "alias": "FIN",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SITUACION",
+        "type": "esriFieldTypeString",
+        "alias": "SITUACION",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LONGITUD",
+        "type": "esriFieldTypeDouble",
+        "alias": "LONGITUD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LATITUD",
+        "type": "esriFieldTypeDouble",
+        "alias": "LATITUD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 176,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

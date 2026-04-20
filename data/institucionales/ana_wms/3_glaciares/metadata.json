@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:41:57.523533+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/ANA_WMS",
+    "service_short_name": "ANA_WMS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer",
+    "layer_id": 3,
+    "layer_name": "Glaciares",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer/3",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer/3",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -8668299.344736464,
+      "ymin": -1828601.7520796699,
+      "xmax": -7761180.807063246,
+      "ymax": -915340.5978853006,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 148923141.92838538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "id",
+        "type": "esriFieldTypeDouble",
+        "alias": "id",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cod_glac",
+        "type": "esriFieldTypeString",
+        "alias": "cod_glac",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombre",
+        "type": "esriFieldTypeString",
+        "alias": "nombre",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "area_km2",
+        "type": "esriFieldTypeDouble",
+        "alias": "area_km2",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "reg",
+        "type": "esriFieldTypeString",
+        "alias": "reg",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "prov",
+        "type": "esriFieldTypeString",
+        "alias": "prov",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "dist",
+        "type": "esriFieldTypeString",
+        "alias": "dist",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cuenca",
+        "type": "esriFieldTypeString",
+        "alias": "cuenca",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "scuenca",
+        "type": "esriFieldTypeString",
+        "alias": "scuenca",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "mcuenca",
+        "type": "esriFieldTypeString",
+        "alias": "mcuenca",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "alt_min",
+        "type": "esriFieldTypeDouble",
+        "alias": "alt_min",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "alt_max",
+        "type": "esriFieldTypeDouble",
+        "alias": "alt_max",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "largomax",
+        "type": "esriFieldTypeDouble",
+        "alias": "largomax",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "anchomax",
+        "type": "esriFieldTypeDouble",
+        "alias": "anchomax",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "id_glims",
+        "type": "esriFieldTypeString",
+        "alias": "id_glims",
+        "length": 14,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cod_glims",
+        "type": "esriFieldTypeString",
+        "alias": "cod_glims",
+        "length": 11,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "orient_pre",
+        "type": "esriFieldTypeString",
+        "alias": "orient_pre",
+        "length": 4,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cordillera",
+        "type": "esriFieldTypeString",
+        "alias": "cordillera",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "vertiente",
+        "type": "esriFieldTypeString",
+        "alias": "vertiente",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "sist_glac",
+        "type": "esriFieldTypeString",
+        "alias": "sist_glac",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_ims",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_ims",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_STAr",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STAr",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_STLe",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLe",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 2610,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

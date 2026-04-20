@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:31:57.143790+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERÚ_500K",
+    "service_short_name": "PERÚ_500K",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer",
+    "layer_id": 13,
+    "layer_name": "Centros Poblados",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer/13",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/FeatureServer/13",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 250000.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.30435226699996,
+      "ymin": -18.39993901699995,
+      "xmax": -68.65995945699996,
+      "ymax": -0.09121289099994101,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "COD_IGN",
+        "type": "esriFieldTypeString",
+        "alias": "COD_IGN",
+        "length": 6,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RASGO_PRIN",
+        "type": "esriFieldTypeString",
+        "alias": "RASGO_PRIN",
+        "length": 25,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CATEGORIA",
+        "type": "esriFieldTypeString",
+        "alias": "CATEGORIA",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBRE",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DISTRITO",
+        "type": "esriFieldTypeString",
+        "alias": "DISTRITO",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROVINCIA",
+        "type": "esriFieldTypeString",
+        "alias": "PROVINCIA",
+        "length": 45,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DEPARTA",
+        "type": "esriFieldTypeString",
+        "alias": "DEPARTA",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "X",
+        "type": "esriFieldTypeDouble",
+        "alias": "X",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Y",
+        "type": "esriFieldTypeDouble",
+        "alias": "Y",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_DISTRI",
+        "type": "esriFieldTypeString",
+        "alias": "COD_DISTRI",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_PROVIN",
+        "type": "esriFieldTypeString",
+        "alias": "COD_PROVIN",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_DEPART",
+        "type": "esriFieldTypeString",
+        "alias": "COD_DEPART",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 4265,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

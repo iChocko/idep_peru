@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:27:40.838832+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/CENTROS_POBLADOS_DISPERSOS",
+    "service_short_name": "CENTROS_POBLADOS_DISPERSOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS_DISPERSOS/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "CENTROS POBLADOS SDOT",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS_DISPERSOS/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS_DISPERSOS/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 2000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.19269149899998,
+      "ymin": -17.24256130699996,
+      "xmax": -68.65933666899997,
+      "ymax": -0.3733249289999776,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "ubigeo",
+        "type": "esriFieldTypeString",
+        "alias": "ubigeo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombdep",
+        "type": "esriFieldTypeString",
+        "alias": "nombdep",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombprov",
+        "type": "esriFieldTypeString",
+        "alias": "nombprov",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombdist",
+        "type": "esriFieldTypeString",
+        "alias": "nombdist",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cen_pob",
+        "type": "esriFieldTypeString",
+        "alias": "cen_pob",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "pob",
+        "type": "esriFieldTypeInteger",
+        "alias": "pob",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "viv",
+        "type": "esriFieldTypeInteger",
+        "alias": "viv",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "viv_part",
+        "type": "esriFieldTypeInteger",
+        "alias": "viv_part",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "viv_part_o",
+        "type": "esriFieldTypeInteger",
+        "alias": "viv_part_o",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "viv_part_1",
+        "type": "esriFieldTypeInteger",
+        "alias": "viv_part_1",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "pob_viv_pa",
+        "type": "esriFieldTypeInteger",
+        "alias": "pob_viv_pa",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cap",
+        "type": "esriFieldTypeString",
+        "alias": "cap",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "capital",
+        "type": "esriFieldTypeString",
+        "alias": "capital",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "id_renac",
+        "type": "esriFieldTypeString",
+        "alias": "id_renac",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nro_asient",
+        "type": "esriFieldTypeString",
+        "alias": "nro_asient",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "cenpob_ren",
+        "type": "esriFieldTypeString",
+        "alias": "cenpob_ren",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "distrito_1",
+        "type": "esriFieldTypeString",
+        "alias": "distrito_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codcp_inei",
+        "type": "esriFieldTypeString",
+        "alias": "codcp_inei",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "vigencia",
+        "type": "esriFieldTypeString",
+        "alias": "vigencia",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_inst",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_inst",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "inst",
+        "type": "esriFieldTypeString",
+        "alias": "inst",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_accio",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_accio",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "categoria",
+        "type": "esriFieldTypeString",
+        "alias": "categoria",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "norma",
+        "type": "esriFieldTypeString",
+        "alias": "norma",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "x",
+        "type": "esriFieldTypeDouble",
+        "alias": "x",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "y",
+        "type": "esriFieldTypeDouble",
+        "alias": "y",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "iddpto",
+        "type": "esriFieldTypeString",
+        "alias": "iddpto",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "idprov",
+        "type": "esriFieldTypeString",
+        "alias": "idprov",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_inst",
+        "type": "esriFieldTypeDate",
+        "alias": "fecha_inst",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "descarga",
+        "type": "esriFieldTypeString",
+        "alias": "descarga",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 2054,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

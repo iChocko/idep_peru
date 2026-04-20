@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T16:02:41.752327+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 74,
+    "layer_name": "Límites Políticos Administrativo",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/74",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/74",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolyline",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -75.94621158299998,
+      "ymin": -11.44825502699996,
+      "xmax": -70.49456809599997,
+      "ymax": -7.260744350999971,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeDouble",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codcar",
+        "type": "esriFieldTypeString",
+        "alias": "codcar",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "infobj",
+        "type": "esriFieldTypeString",
+        "alias": "infobj",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecreg",
+        "type": "esriFieldTypeDate",
+        "alias": "fecreg",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autoreg",
+        "type": "esriFieldTypeString",
+        "alias": "autoreg",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "proreg",
+        "type": "esriFieldTypeString",
+        "alias": "proreg",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecmod",
+        "type": "esriFieldTypeDate",
+        "alias": "fecmod",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autormod",
+        "type": "esriFieldTypeString",
+        "alias": "autormod",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codepsg",
+        "type": "esriFieldTypeDouble",
+        "alias": "codepsg",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codlim",
+        "type": "esriFieldTypeDouble",
+        "alias": "codlim",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "long",
+        "type": "esriFieldTypeDouble",
+        "alias": "long",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "sitlim",
+        "type": "esriFieldTypeDouble",
+        "alias": "sitlim",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "norleg",
+        "type": "esriFieldTypeString",
+        "alias": "norleg",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecnor",
+        "type": "esriFieldTypeDate",
+        "alias": "fecnor",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "pailim",
+        "type": "esriFieldTypeDouble",
+        "alias": "pailim",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "globalid",
+        "type": "esriFieldTypeString",
+        "alias": "globalid",
+        "length": 38,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_length_",
+        "type": "esriFieldTypeDouble",
+        "alias": "st_length_",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 28,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

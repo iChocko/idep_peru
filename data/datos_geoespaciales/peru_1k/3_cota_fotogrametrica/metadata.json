@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:30:49.495139+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERU_1k",
+    "service_short_name": "PERU_1k",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer",
+    "layer_id": 3,
+    "layer_name": "COTA FOTOGRAMETRICA",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/3",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/3",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 2500.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.03118450299996,
+      "ymin": -15.844954518999941,
+      "xmax": -70.02514348199998,
+      "ymax": -15.840063630999964,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "PROYECTOS_ESPECIALES_DBO_PUNTOS",
+        "type": "esriFieldTypeString",
+        "alias": "PROYECTOS_ESPECIALES.DBO.PUNTOS_DE_CONTROL_PUNTOS_DE_CONTROL_COTA_FOTOGRAMETRICA.Entity",
+        "length": 16,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Elevation",
+        "type": "esriFieldTypeDouble",
+        "alias": "Elevation",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Layer",
+        "type": "esriFieldTypeString",
+        "alias": "Layer",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Color",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "Color",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RefName",
+        "type": "esriFieldTypeString",
+        "alias": "RefName",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Style",
+        "type": "esriFieldTypeString",
+        "alias": "Style",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 95,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

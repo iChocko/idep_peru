@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:41:59.575400+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/ANA_WMS",
+    "service_short_name": "ANA_WMS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer",
+    "layer_id": 4,
+    "layer_name": "Hidrometeorológica",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer/4",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/FeatureServer/4",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -9050274.601493137,
+      "ymin": -2062283.353602341,
+      "xmax": -7662829.197487106,
+      "ymax": -12987.282937590138,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 148923141.92838538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_TIPEST",
+        "type": "esriFieldTypeString",
+        "alias": "COD_TIPEST",
+        "length": 1,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIP_EST",
+        "type": "esriFieldTypeString",
+        "alias": "TIP_EST",
+        "length": 15,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_SUBEST",
+        "type": "esriFieldTypeString",
+        "alias": "COD_SUBEST",
+        "length": 3,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIP_SUBEST",
+        "type": "esriFieldTypeString",
+        "alias": "TIP_SUBEST",
+        "length": 40,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_EST",
+        "type": "esriFieldTypeString",
+        "alias": "COD_EST",
+        "length": 2,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESTADO",
+        "type": "esriFieldTypeString",
+        "alias": "ESTADO",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ANO_INICIO",
+        "type": "esriFieldTypeString",
+        "alias": "ANO_INICIO",
+        "length": 4,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ANO_FINAL",
+        "type": "esriFieldTypeString",
+        "alias": "ANO_FINAL",
+        "length": 4,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INSTI_OPER",
+        "type": "esriFieldTypeString",
+        "alias": "INSTI_OPER",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RIO",
+        "type": "esriFieldTypeString",
+        "alias": "RIO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AREACAP",
+        "type": "esriFieldTypeDouble",
+        "alias": "AREACAP",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Nombre",
+        "type": "esriFieldTypeString",
+        "alias": "Nombre",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODIGO",
+        "type": "esriFieldTypeString",
+        "alias": "CODIGO",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 2266,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

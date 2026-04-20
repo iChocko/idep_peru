@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:54:41.383292+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 44,
+    "layer_name": "Área Político Administrativo",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/44",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/44",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -72.42873873199994,
+      "ymin": -13.397816527999964,
+      "xmax": -68.65199178099994,
+      "ymax": -9.876142761999972,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "INSTITUCIONALES.DBO.Límite_MADIOS.area",
+        "type": "esriFieldTypeDouble",
+        "alias": "area",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "permietro",
+        "type": "esriFieldTypeDouble",
+        "alias": "permietro",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codigo",
+        "type": "esriFieldTypeString",
+        "alias": "codigo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo",
+        "type": "esriFieldTypeString",
+        "alias": "tipo",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_regi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_regi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsabl",
+        "type": "esriFieldTypeString",
+        "alias": "responsabl",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "procedimie",
+        "type": "esriFieldTypeString",
+        "alias": "procedimie",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "norma_lega",
+        "type": "esriFieldTypeString",
+        "alias": "norma_lega",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_norm",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_norm",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_autor",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_autor",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autoridad",
+        "type": "esriFieldTypeString",
+        "alias": "autoridad",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "departamen",
+        "type": "esriFieldTypeString",
+        "alias": "departamen",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ubigeo_dep",
+        "type": "esriFieldTypeString",
+        "alias": "ubigeo_dep",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "provincia",
+        "type": "esriFieldTypeString",
+        "alias": "provincia",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ubigeo_pro",
+        "type": "esriFieldTypeString",
+        "alias": "ubigeo_pro",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "distrito",
+        "type": "esriFieldTypeString",
+        "alias": "distrito",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ubigeo_dis",
+        "type": "esriFieldTypeString",
+        "alias": "ubigeo_dis",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "frontera",
+        "type": "esriFieldTypeString",
+        "alias": "frontera",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 15,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

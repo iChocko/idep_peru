@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:31:27.595772+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERU_1k",
+    "service_short_name": "PERU_1k",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer",
+    "layer_id": 48,
+    "layer_name": "CURVA NIVEL INTERMEDIA",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/48",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/48",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolyline",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 1000.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.03119444499998,
+      "ymin": -15.845000023999944,
+      "xmax": -70.02499999799994,
+      "ymax": -15.840000000999964,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "PROYECTOS_ESPECIALES_DBO_RELIEV",
+        "type": "esriFieldTypeString",
+        "alias": "PROYECTOS_ESPECIALES.DBO.RELIEVE_CURVAS_DE_NIVEL_CURVA_NIVEL_INTERMEDIA.Entity",
+        "length": 16,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Level_",
+        "type": "esriFieldTypeInteger",
+        "alias": "Level",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Elevation",
+        "type": "esriFieldTypeDouble",
+        "alias": "Elevation",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "MsLink_DMRS",
+        "type": "esriFieldTypeInteger",
+        "alias": "MsLink-DMRS",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "MsCtlg_DMRS",
+        "type": "esriFieldTypeInteger",
+        "alias": "MsCtlg-DMRS",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Layer",
+        "type": "esriFieldTypeString",
+        "alias": "Layer",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Color",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "Color",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Linetype",
+        "type": "esriFieldTypeString",
+        "alias": "Linetype",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LineWt",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "LineWt",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RefName",
+        "type": "esriFieldTypeString",
+        "alias": "RefName",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 385,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

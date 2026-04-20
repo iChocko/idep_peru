@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:31:12.423246+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/PERU_1k",
+    "service_short_name": "PERU_1k",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer",
+    "layer_id": 27,
+    "layer_name": "ESTRUCTURA",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/27",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/PERU_1k/FeatureServer/27",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolyline",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 1000.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.03086392799997,
+      "ymin": -15.842617338999958,
+      "xmax": -70.02792881099998,
+      "ymax": -15.84055183299995,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "PROYECTOS_ESPECIALES_DBO_AREAS_",
+        "type": "esriFieldTypeString",
+        "alias": "PROYECTOS_ESPECIALES.DBO.AREAS_EDIFICADAS_ACCIDENTES_CULTURALES_MISCELANEOS_ESTRUCTURA.Entity",
+        "length": 16,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Elevation",
+        "type": "esriFieldTypeDouble",
+        "alias": "Elevation",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Layer",
+        "type": "esriFieldTypeString",
+        "alias": "Layer",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LyrHandle",
+        "type": "esriFieldTypeString",
+        "alias": "LyrHandle",
+        "length": 16,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Color",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "Color",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Linetype",
+        "type": "esriFieldTypeString",
+        "alias": "Linetype",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LineWt",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "LineWt",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "RefName",
+        "type": "esriFieldTypeString",
+        "alias": "RefName",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 5,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

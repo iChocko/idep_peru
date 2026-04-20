@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:27:29.628085+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE",
+    "service_short_name": "CARTOGRAFIA_DISPONIBLE",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "ESCALA 1: 100 000ACT",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.49999999999994,
+      "ymin": -18.499999999999943,
+      "xmax": -68.49999999999994,
+      "ymax": 5.684341886080802e-14,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeInteger",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBRE",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODIGO",
+        "type": "esriFieldTypeString",
+        "alias": "CODIGO",
+        "length": 4,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESCALA",
+        "type": "esriFieldTypeString",
+        "alias": "ESCALA",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SISTEMA",
+        "type": "esriFieldTypeString",
+        "alias": "SISTEMA",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DATUM",
+        "type": "esriFieldTypeString",
+        "alias": "DATUM",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_INTER",
+        "type": "esriFieldTypeDouble",
+        "alias": "COD_INTER",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NUM_HOJA",
+        "type": "esriFieldTypeDouble",
+        "alias": "NUM_HOJA",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_100",
+        "type": "esriFieldTypeString",
+        "alias": "COD_100",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SITUACION",
+        "type": "esriFieldTypeString",
+        "alias": "SITUACION",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ACTUALIZADO",
+        "type": "esriFieldTypeString",
+        "alias": "ACTUALIZADO",
+        "length": 5,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 107,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

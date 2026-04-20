@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:27:46.831497+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/CUADRO_DE_EMPALMES",
+    "service_short_name": "CUADRO_DE_EMPALMES",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CUADRO_DE_EMPALMES/FeatureServer",
+    "layer_id": 3,
+    "layer_name": "ESCALA 1: 100 000",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CUADRO_DE_EMPALMES/FeatureServer/3",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CUADRO_DE_EMPALMES/FeatureServer/3",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.49999999999994,
+      "ymin": -18.499999999999943,
+      "xmax": -68.49999999999994,
+      "ymax": 5.684341886080802e-14,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "COD_IGN",
+        "type": "esriFieldTypeString",
+        "alias": "Codigo IGN",
+        "length": 5,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "RASGO_PRIN",
+        "type": "esriFieldTypeString",
+        "alias": "Rasgo Principal",
+        "length": 15,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "Nombre Hoja",
+        "length": 30,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "CODIGO",
+        "type": "esriFieldTypeString",
+        "alias": "Codigo Hoja",
+        "length": 4,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "ESCALA",
+        "type": "esriFieldTypeString",
+        "alias": "Escala",
+        "length": 10,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "SISTEMA",
+        "type": "esriFieldTypeString",
+        "alias": "Sistema",
+        "length": 20,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "DATUM",
+        "type": "esriFieldTypeString",
+        "alias": "Datum Geodesico",
+        "length": 20,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "COD_INTER",
+        "type": "esriFieldTypeDouble",
+        "alias": "Codigo Internacional",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "NUM_HOJA",
+        "type": "esriFieldTypeDouble",
+        "alias": "Numero de Hoja",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "COD_100",
+        "type": "esriFieldTypeString",
+        "alias": "COD_100",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SITUACION",
+        "type": "esriFieldTypeString",
+        "alias": "SITUACION",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "URL",
+        "type": "esriFieldTypeString",
+        "alias": "URL",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODIGOVENTA",
+        "type": "esriFieldTypeString",
+        "alias": "CODIGOVENTA",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBREVENTA",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBREVENTA",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 501,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:48:26.095753+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 3,
+    "layer_name": "Permisos Forestales",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/3",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/3",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -78.48963441999996,
+      "ymin": -6.613638979999962,
+      "xmax": -77.16283953999994,
+      "ymax": -4.023114319999934,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SUPSIG",
+        "type": "esriFieldTypeDouble",
+        "alias": "SUPSIG",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SUPAPR",
+        "type": "esriFieldTypeDouble",
+        "alias": "SUPAPR",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "VOLAPR",
+        "type": "esriFieldTypeDouble",
+        "alias": "VOLAPR",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CNTD",
+        "type": "esriFieldTypeDouble",
+        "alias": "CNTD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_Leng",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape_Leng",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "id",
+        "type": "esriFieldTypeString",
+        "alias": "id",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMDEP",
+        "type": "esriFieldTypeString",
+        "alias": "NOMDEP",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMPRO",
+        "type": "esriFieldTypeString",
+        "alias": "NOMPRO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMDIS",
+        "type": "esriFieldTypeString",
+        "alias": "NOMDIS",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SECTOR",
+        "type": "esriFieldTypeString",
+        "alias": "SECTOR",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ORIGEN",
+        "type": "esriFieldTypeInteger",
+        "alias": "ORIGEN",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FUENTE",
+        "type": "esriFieldTypeString",
+        "alias": "FUENTE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIPPER",
+        "type": "esriFieldTypeInteger",
+        "alias": "TIPPER",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NUMPER",
+        "type": "esriFieldTypeString",
+        "alias": "NUMPER",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECINI",
+        "type": "esriFieldTypeString",
+        "alias": "FECINI",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECTER",
+        "type": "esriFieldTypeString",
+        "alias": "FECTER",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SITUAC",
+        "type": "esriFieldTypeInteger",
+        "alias": "SITUAC",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DOCLEG",
+        "type": "esriFieldTypeString",
+        "alias": "DOCLEG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECLEG",
+        "type": "esriFieldTypeString",
+        "alias": "FECLEG",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ASIGNA",
+        "type": "esriFieldTypeInteger",
+        "alias": "ASIGNA",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMTIT",
+        "type": "esriFieldTypeString",
+        "alias": "NOMTIT",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMREL",
+        "type": "esriFieldTypeString",
+        "alias": "NOMREL",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NUMRUC",
+        "type": "esriFieldTypeString",
+        "alias": "NUMRUC",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NRODOC",
+        "type": "esriFieldTypeString",
+        "alias": "NRODOC",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIPDOC",
+        "type": "esriFieldTypeInteger",
+        "alias": "TIPDOC",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMCCN",
+        "type": "esriFieldTypeString",
+        "alias": "NOMCCN",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODCAT",
+        "type": "esriFieldTypeString",
+        "alias": "CODCAT",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AUTFOR",
+        "type": "esriFieldTypeInteger",
+        "alias": "AUTFOR",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESOSI",
+        "type": "esriFieldTypeString",
+        "alias": "RESOSI",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESAUT",
+        "type": "esriFieldTypeString",
+        "alias": "RESAUT",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESTCON",
+        "type": "esriFieldTypeInteger",
+        "alias": "ESTCON",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECCON",
+        "type": "esriFieldTypeString",
+        "alias": "FECCON",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESTOSI",
+        "type": "esriFieldTypeInteger",
+        "alias": "ESTOSI",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECOSI",
+        "type": "esriFieldTypeString",
+        "alias": "FECOSI",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DOCTIT",
+        "type": "esriFieldTypeString",
+        "alias": "DOCTIT",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NROPAR",
+        "type": "esriFieldTypeString",
+        "alias": "NROPAR",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DOCREG",
+        "type": "esriFieldTypeString",
+        "alias": "DOCREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECREG",
+        "type": "esriFieldTypeString",
+        "alias": "FECREG",
+        "length": 24,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ZONUTM",
+        "type": "esriFieldTypeInteger",
+        "alias": "ZONUTM",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DOCGES",
+        "type": "esriFieldTypeString",
+        "alias": "DOCGES",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NIVAPR",
+        "type": "esriFieldTypeInteger",
+        "alias": "NIVAPR",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PRODAPR",
+        "type": "esriFieldTypeInteger",
+        "alias": "PRODAPR",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIPGES",
+        "type": "esriFieldTypeInteger",
+        "alias": "TIPGES",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "UM",
+        "type": "esriFieldTypeInteger",
+        "alias": "UM",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESPECIE",
+        "type": "esriFieldTypeString",
+        "alias": "ESPECIE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OBSERV",
+        "type": "esriFieldTypeString",
+        "alias": "OBSERV",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PDF",
+        "type": "esriFieldTypeString",
+        "alias": "PDF",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ANO",
+        "type": "esriFieldTypeInteger",
+        "alias": "ANO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 110,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

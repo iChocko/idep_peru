@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:52:59.014194+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 31,
+    "layer_name": "ZEE Altomayo",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/31",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/31",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -77.77601676799998,
+      "ymin": -6.432992902999956,
+      "xmax": -76.70603855699994,
+      "ymax": -5.4075771769999506,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FID_zee",
+        "type": "esriFieldTypeDouble",
+        "alias": "FID_zee",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INSTITUCIONALES.DBO.zee_altomayo_SANMART.AREA",
+        "type": "esriFieldTypeDouble",
+        "alias": "AREA",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PERIMETER",
+        "type": "esriFieldTypeDouble",
+        "alias": "PERIMETER",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ZEECODE",
+        "type": "esriFieldTypeDouble",
+        "alias": "ZEECODE",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Hectares",
+        "type": "esriFieldTypeDouble",
+        "alias": "Hectares",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape_Leng",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape_Leng",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DES_ZEE",
+        "type": "esriFieldTypeString",
+        "alias": "DES_ZEE",
+        "length": 250,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ZEE_GRANDE",
+        "type": "esriFieldTypeString",
+        "alias": "ZEE_GRANDE",
+        "length": 250,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ZEE_RESUME",
+        "type": "esriFieldTypeString",
+        "alias": "ZEE_RESUME",
+        "length": 250,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AG_ANUAL",
+        "type": "esriFieldTypeString",
+        "alias": "AG_ANUAL",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AG_PEREN",
+        "type": "esriFieldTypeString",
+        "alias": "AG_PEREN",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "GANADERIA",
+        "type": "esriFieldTypeString",
+        "alias": "GANADERIA",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "EXT_MADERA",
+        "type": "esriFieldTypeString",
+        "alias": "EXT_MADERA",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "EXT_NO_MAD",
+        "type": "esriFieldTypeString",
+        "alias": "EXT_NO_MAD",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AGROFOR",
+        "type": "esriFieldTypeString",
+        "alias": "AGROFOR",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AGROSILVOP",
+        "type": "esriFieldTypeString",
+        "alias": "AGROSILVOP",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PESCA_SUB",
+        "type": "esriFieldTypeString",
+        "alias": "PESCA_SUB",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PESCA_COM",
+        "type": "esriFieldTypeString",
+        "alias": "PESCA_COM",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PISCICULTU",
+        "type": "esriFieldTypeString",
+        "alias": "PISCICULTU",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "EXPLO_MINE",
+        "type": "esriFieldTypeString",
+        "alias": "EXPLO_MINE",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CONSERVACI",
+        "type": "esriFieldTypeString",
+        "alias": "CONSERVACI",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "REFORESTA",
+        "type": "esriFieldTypeString",
+        "alias": "REFORESTA",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CAZA_SUB",
+        "type": "esriFieldTypeString",
+        "alias": "CAZA_SUB",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INVESTIGAC",
+        "type": "esriFieldTypeString",
+        "alias": "INVESTIGAC",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INFRA_VIAL",
+        "type": "esriFieldTypeString",
+        "alias": "INFRA_VIAL",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INFRA_URB_",
+        "type": "esriFieldTypeString",
+        "alias": "INFRA_URB_",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ACT_PETRO",
+        "type": "esriFieldTypeString",
+        "alias": "ACT_PETRO",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBRE",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PRONV_CCPP",
+        "type": "esriFieldTypeString",
+        "alias": "PRONV_CCPP",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DISTR_CCPP",
+        "type": "esriFieldTypeString",
+        "alias": "DISTR_CCPP",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CCPP_CATEG",
+        "type": "esriFieldTypeString",
+        "alias": "CCPP_CATEG",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 554,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

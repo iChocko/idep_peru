@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:27:41.728992+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/CENTROS_POBLADOS",
+    "service_short_name": "CENTROS_POBLADOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS/FeatureServer",
+    "layer_id": 0,
+    "layer_name": "Capital  Departamental",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS/FeatureServer/0",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS/FeatureServer/0",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -8975358.106149344,
+      "ymin": -2039156.766304234,
+      "xmax": -7701628.0995164355,
+      "ymax": -397508.6202353484,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.0002,
+        "mTolerance": 0.0002,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 148923141.92838538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "FUENTE",
+        "type": "esriFieldTypeString",
+        "alias": "FUENTE",
+        "length": 5,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "F_CODE",
+        "type": "esriFieldTypeString",
+        "alias": "F_CODE",
+        "length": 5,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CóDIGO",
+        "type": "esriFieldTypeString",
+        "alias": "CóDIGO",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CAT_POBLAD",
+        "type": "esriFieldTypeString",
+        "alias": "CAT_POBLAD",
+        "length": 30,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DEP",
+        "type": "esriFieldTypeString",
+        "alias": "DEP",
+        "length": 40,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CAP_DEP",
+        "type": "esriFieldTypeString",
+        "alias": "CAP_DEP",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "X_COORD",
+        "type": "esriFieldTypeDouble",
+        "alias": "X_COORD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Y_COORD",
+        "type": "esriFieldTypeDouble",
+        "alias": "Y_COORD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 25,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

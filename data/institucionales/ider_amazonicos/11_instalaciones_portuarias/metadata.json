@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:48:46.658996+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 11,
+    "layer_name": "Instalaciones Portuarias",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/11",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/11",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -77.41792160699998,
+      "ymin": -7.349227047999932,
+      "xmax": -71.86448693599993,
+      "ymax": -2.488313593999976,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PORTYP",
+        "type": "esriFieldTypeDouble",
+        "alias": "PORTYP",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CONRIV",
+        "type": "esriFieldTypeDouble",
+        "alias": "CONRIV",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESTACT",
+        "type": "esriFieldTypeDouble",
+        "alias": "ESTACT",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ACCESO",
+        "type": "esriFieldTypeDouble",
+        "alias": "ACCESO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TRAFICO",
+        "type": "esriFieldTypeDouble",
+        "alias": "TRAFICO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "CODOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "NOMOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INFOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "INFOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FUENTE",
+        "type": "esriFieldTypeString",
+        "alias": "FUENTE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECREG",
+        "type": "esriFieldTypeDate",
+        "alias": "FECREG",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESREG",
+        "type": "esriFieldTypeString",
+        "alias": "RESREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROREG",
+        "type": "esriFieldTypeString",
+        "alias": "PROREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECMOD",
+        "type": "esriFieldTypeDate",
+        "alias": "FECMOD",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESMOD",
+        "type": "esriFieldTypeString",
+        "alias": "RESMOD",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ENCARG",
+        "type": "esriFieldTypeString",
+        "alias": "ENCARG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeString",
+        "alias": "GlobalID",
+        "length": 38,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_PDF",
+        "type": "esriFieldTypeString",
+        "alias": "COD_PDF",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "created_us",
+        "type": "esriFieldTypeString",
+        "alias": "created_us",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "created_da",
+        "type": "esriFieldTypeDate",
+        "alias": "created_da",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "last_edite",
+        "type": "esriFieldTypeString",
+        "alias": "last_edite",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "last_edi_1",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edi_1",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 44,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

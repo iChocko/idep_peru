@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:27:36.501595+00:00",
+  "source": {
+    "folder": "DATOS_GEOESPACIALES",
+    "service_name": "DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE",
+    "service_short_name": "CARTOGRAFIA_DISPONIBLE",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/FeatureServer",
+    "layer_id": 6,
+    "layer_name": "ESCALA 1: 1 000",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/FeatureServer/6",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/FeatureServer/6",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -79.06249999999994,
+      "ymin": -17.66444444399997,
+      "xmax": -69.17023056099998,
+      "ymax": -7.138776388999929,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "CODIGO",
+        "type": "esriFieldTypeString",
+        "alias": "CODIGO",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DTO",
+        "type": "esriFieldTypeString",
+        "alias": "DTO",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROV",
+        "type": "esriFieldTypeString",
+        "alias": "PROV",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DIST",
+        "type": "esriFieldTypeString",
+        "alias": "DIST",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESCALA",
+        "type": "esriFieldTypeString",
+        "alias": "ESCALA",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CONVENIO",
+        "type": "esriFieldTypeString",
+        "alias": "CONVENIO",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INSUMO",
+        "type": "esriFieldTypeString",
+        "alias": "INSUMO",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FUENTE",
+        "type": "esriFieldTypeString",
+        "alias": "FUENTE",
+        "length": 35,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AÑO",
+        "type": "esriFieldTypeDouble",
+        "alias": "AÑO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 977,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

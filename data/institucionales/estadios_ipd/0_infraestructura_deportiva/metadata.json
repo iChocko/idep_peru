@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:48:22.529268+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/ESTADIOS_IPD",
+    "service_short_name": "ESTADIOS_IPD",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ESTADIOS_IPD/FeatureServer",
+    "layer_id": 0,
+    "layer_name": "INFRAESTRUCTURA DEPORTIVA",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ESTADIOS_IPD/FeatureServer/0",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ESTADIOS_IPD/FeatureServer/0",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.26596897799999,
+      "ymin": -18.011339137999983,
+      "xmax": -69.18686726199996,
+      "ymax": -3.5056083389999344,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "ESTE",
+        "type": "esriFieldTypeDouble",
+        "alias": "ESTE",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NORTE",
+        "type": "esriFieldTypeDouble",
+        "alias": "NORTE",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ORDEN",
+        "type": "esriFieldTypeString",
+        "alias": "ORDEN",
+        "length": 10,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DEPARTAMENTO",
+        "type": "esriFieldTypeString",
+        "alias": "DEPARTAMENTO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROVINCIA",
+        "type": "esriFieldTypeString",
+        "alias": "PROVINCIA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DISTRITO",
+        "type": "esriFieldTypeString",
+        "alias": "DISTRITO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMBRE",
+        "type": "esriFieldTypeString",
+        "alias": "NOMBRE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DIRECCIÓN",
+        "type": "esriFieldTypeString",
+        "alias": "DIRECCIÓN",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TIPO",
+        "type": "esriFieldTypeString",
+        "alias": "TIPO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DISCIPLINA",
+        "type": "esriFieldTypeString",
+        "alias": "DISCIPLINA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROPIETARIO",
+        "type": "esriFieldTypeString",
+        "alias": "PROPIETARIO",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CATEGORIA",
+        "type": "esriFieldTypeString",
+        "alias": "CATEGORIA",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "URL_FOTOS",
+        "type": "esriFieldTypeString",
+        "alias": "URL_FOTOS",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 217,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

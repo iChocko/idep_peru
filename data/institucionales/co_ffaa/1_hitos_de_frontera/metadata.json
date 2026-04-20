@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:45:48.587173+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/CO_FFAA",
+    "service_short_name": "CO_FFAA",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/CO_FFAA/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "HITOS DE FRONTERA",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/CO_FFAA/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/CO_FFAA/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -80.48216416699995,
+      "ymin": -18.362205483999958,
+      "xmax": -68.65201388899999,
+      "ymax": -0.113020555999924,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "GEO",
+        "type": "esriFieldTypeDouble",
+        "alias": "GEO",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "Latitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "Latitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Longitud",
+        "type": "esriFieldTypeDouble",
+        "alias": "Longitud",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FRONTERA",
+        "type": "esriFieldTypeString",
+        "alias": "FRONTERA",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "SECCIÓN",
+        "type": "esriFieldTypeString",
+        "alias": "SECCIÓN",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "SECTOR",
+        "type": "esriFieldTypeString",
+        "alias": "SECTOR",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "HITO",
+        "type": "esriFieldTypeString",
+        "alias": "HITO",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "HITO_NOMBR",
+        "type": "esriFieldTypeString",
+        "alias": "HITO_NOMBR",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "TIPO",
+        "type": "esriFieldTypeString",
+        "alias": "TIPO",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "PAIS",
+        "type": "esriFieldTypeString",
+        "alias": "PAIS",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "LAT",
+        "type": "esriFieldTypeString",
+        "alias": "LAT",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "LONG",
+        "type": "esriFieldTypeString",
+        "alias": "LONG",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "MATERIAL",
+        "type": "esriFieldTypeString",
+        "alias": "MATERIAL",
+        "length": 254,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "DDLat",
+        "type": "esriFieldTypeString",
+        "alias": "DDLat",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DDLon",
+        "type": "esriFieldTypeString",
+        "alias": "DDLon",
+        "length": 255,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 853,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

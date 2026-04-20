@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T16:02:55.325599+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/INFRAESTRUCTURA_SOCIAL",
+    "service_short_name": "INFRAESTRUCTURA_SOCIAL",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/INFRAESTRUCTURA_SOCIAL/FeatureServer",
+    "layer_id": 0,
+    "layer_name": "COMISARIAS",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/INFRAESTRUCTURA_SOCIAL/FeatureServer/0",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/INFRAESTRUCTURA_SOCIAL/FeatureServer/0",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 500,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.30612099999996,
+      "ymin": -18.307723332999956,
+      "xmax": -68.98105999999996,
+      "ymax": -0.9706149999999525,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeInteger",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "dpto",
+        "type": "esriFieldTypeString",
+        "alias": "dpto",
+        "length": 25,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "prov",
+        "type": "esriFieldTypeString",
+        "alias": "prov",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "dist",
+        "type": "esriFieldTypeString",
+        "alias": "dist",
+        "length": 75,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nombre",
+        "type": "esriFieldTypeString",
+        "alias": "nombre",
+        "length": 200,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "direccion",
+        "type": "esriFieldTypeString",
+        "alias": "direccion",
+        "length": 250,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "estado",
+        "type": "esriFieldTypeString",
+        "alias": "estado",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "capacidad",
+        "type": "esriFieldTypeString",
+        "alias": "capacidad",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "observacio",
+        "type": "esriFieldTypeString",
+        "alias": "observacio",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "proyecto",
+        "type": "esriFieldTypeString",
+        "alias": "proyecto",
+        "length": 200,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "url",
+        "type": "esriFieldTypeString",
+        "alias": "url",
+        "length": 245,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "url_img",
+        "type": "esriFieldTypeString",
+        "alias": "url_img",
+        "length": 245,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente_des",
+        "type": "esriFieldTypeString",
+        "alias": "fuente_des",
+        "length": 125,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_cdi",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_cdi",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "bdcenepred",
+        "type": "esriFieldTypeString",
+        "alias": "bdcenepred",
+        "length": 15,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_act",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_act",
+        "length": 36,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "descripcio",
+        "type": "esriFieldTypeString",
+        "alias": "descripcio",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ccpp",
+        "type": "esriFieldTypeString",
+        "alias": "ccpp",
+        "length": 250,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "operador",
+        "type": "esriFieldTypeString",
+        "alias": "operador",
+        "length": 15,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Fuente_1",
+        "type": "esriFieldTypeString",
+        "alias": "Fuente_1",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 2283,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

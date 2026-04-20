@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:52:01.620210+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 21,
+    "layer_name": "Especies Forestales",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/21",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/21",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -77.09462252999998,
+      "ymin": -8.22450570899997,
+      "xmax": -76.20893308099994,
+      "ymax": -6.415355029999944,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DAP",
+        "type": "esriFieldTypeDouble",
+        "alias": "DAP",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "HC",
+        "type": "esriFieldTypeDouble",
+        "alias": "HC",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Vol_",
+        "type": "esriFieldTypeDouble",
+        "alias": "Vol_",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Orden",
+        "type": "esriFieldTypeDouble",
+        "alias": "Orden",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Este",
+        "type": "esriFieldTypeDouble",
+        "alias": "Este",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Norte",
+        "type": "esriFieldTypeDouble",
+        "alias": "Norte",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Titular",
+        "type": "esriFieldTypeString",
+        "alias": "Titular",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Contrato",
+        "type": "esriFieldTypeString",
+        "alias": "Contrato",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RDE",
+        "type": "esriFieldTypeString",
+        "alias": "RDE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Especie",
+        "type": "esriFieldTypeString",
+        "alias": "Especie",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Condición",
+        "type": "esriFieldTypeString",
+        "alias": "Condición",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 18855,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

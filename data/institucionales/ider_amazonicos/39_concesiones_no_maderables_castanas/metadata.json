@@ -1,0 +1,434 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:53:13.812035+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 39,
+    "layer_name": "Concesiones No Maderables (Castañas)",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/39",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/39",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -70.58041188799996,
+      "ymin": -13.046082311999953,
+      "xmax": -68.66430104899996,
+      "ymax": -11.020408933999931,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "superficie",
+        "type": "esriFieldTypeDouble",
+        "alias": "superficie",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "superfic_1",
+        "type": "esriFieldTypeDouble",
+        "alias": "superfic_1",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "perimetro",
+        "type": "esriFieldTypeDouble",
+        "alias": "perimetro",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "derecho_ap",
+        "type": "esriFieldTypeDouble",
+        "alias": "derecho_ap",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "contrato",
+        "type": "esriFieldTypeString",
+        "alias": "contrato",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_cont",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_cont",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "titular",
+        "type": "esriFieldTypeString",
+        "alias": "titular",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ruc_titula",
+        "type": "esriFieldTypeString",
+        "alias": "ruc_titula",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "representa",
+        "type": "esriFieldTypeString",
+        "alias": "representa",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_docum",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_docum",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "numero_doc",
+        "type": "esriFieldTypeString",
+        "alias": "numero_doc",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "departamen",
+        "type": "esriFieldTypeString",
+        "alias": "departamen",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "provincia",
+        "type": "esriFieldTypeString",
+        "alias": "provincia",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "distrito",
+        "type": "esriFieldTypeString",
+        "alias": "distrito",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autoridad_",
+        "type": "esriFieldTypeString",
+        "alias": "autoridad_",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_inic",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_inic",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_term",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_term",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "documento_",
+        "type": "esriFieldTypeString",
+        "alias": "documento_",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_docu",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_docu",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "certificad",
+        "type": "esriFieldTypeString",
+        "alias": "certificad",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "adecuacion",
+        "type": "esriFieldTypeString",
+        "alias": "adecuacion",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_produ",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_produ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "situacion",
+        "type": "esriFieldTypeString",
+        "alias": "situacion",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "estado_tit",
+        "type": "esriFieldTypeString",
+        "alias": "estado_tit",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_titu",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_titu",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "estado_osi",
+        "type": "esriFieldTypeString",
+        "alias": "estado_osi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_osin",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_osin",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_modi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_modi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecha_regi",
+        "type": "esriFieldTypeString",
+        "alias": "fecha_regi",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsabl",
+        "type": "esriFieldTypeString",
+        "alias": "responsabl",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "procedimie",
+        "type": "esriFieldTypeString",
+        "alias": "procedimie",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "responsa_1",
+        "type": "esriFieldTypeString",
+        "alias": "responsa_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "adenda",
+        "type": "esriFieldTypeString",
+        "alias": "adenda",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "resolucion",
+        "type": "esriFieldTypeString",
+        "alias": "resolucion",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "resoluci_1",
+        "type": "esriFieldTypeString",
+        "alias": "resoluci_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "estado_mod",
+        "type": "esriFieldTypeString",
+        "alias": "estado_mod",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "numero_tit",
+        "type": "esriFieldTypeString",
+        "alias": "numero_tit",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "document_1",
+        "type": "esriFieldTypeString",
+        "alias": "document_1",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "area_redim",
+        "type": "esriFieldTypeString",
+        "alias": "area_redim",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "document_2",
+        "type": "esriFieldTypeString",
+        "alias": "document_2",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "titular_an",
+        "type": "esriFieldTypeString",
+        "alias": "titular_an",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "numero_con",
+        "type": "esriFieldTypeString",
+        "alias": "numero_con",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 1170,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:48:47.839768+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 12,
+    "layer_name": "Instalaciones Aeroportuarias",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/12",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/12",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPoint",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -77.60334166699994,
+      "ymin": -7.335805554999979,
+      "xmax": -70.50818055499997,
+      "ymax": -0.11930555499992579,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeDouble",
+        "alias": "OBJECTID",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AERTYP",
+        "type": "esriFieldTypeDouble",
+        "alias": "AERTYP",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TITTYP",
+        "type": "esriFieldTypeDouble",
+        "alias": "TITTYP",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "USO",
+        "type": "esriFieldTypeDouble",
+        "alias": "USO",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESCSER",
+        "type": "esriFieldTypeDouble",
+        "alias": "ESCSER",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ESTACT",
+        "type": "esriFieldTypeDouble",
+        "alias": "ESTACT",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LONGIT",
+        "type": "esriFieldTypeDouble",
+        "alias": "LONGIT",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "LATITU",
+        "type": "esriFieldTypeDouble",
+        "alias": "LATITU",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ALTITUD",
+        "type": "esriFieldTypeDouble",
+        "alias": "ALTITUD",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "SUPERFI",
+        "type": "esriFieldTypeDouble",
+        "alias": "SUPERFI",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CONSER",
+        "type": "esriFieldTypeDouble",
+        "alias": "CONSER",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "CODOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "NOMOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "NOMOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "INFOBJ",
+        "type": "esriFieldTypeString",
+        "alias": "INFOBJ",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FUENTE",
+        "type": "esriFieldTypeString",
+        "alias": "FUENTE",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECREG",
+        "type": "esriFieldTypeDate",
+        "alias": "FECREG",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESREG",
+        "type": "esriFieldTypeString",
+        "alias": "RESREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "PROREG",
+        "type": "esriFieldTypeString",
+        "alias": "PROREG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "FECMOD",
+        "type": "esriFieldTypeDate",
+        "alias": "FECMOD",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "RESMOD",
+        "type": "esriFieldTypeString",
+        "alias": "RESMOD",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "TITULA",
+        "type": "esriFieldTypeString",
+        "alias": "TITULA",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CODMTC",
+        "type": "esriFieldTypeString",
+        "alias": "CODMTC",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "DIMENS",
+        "type": "esriFieldTypeString",
+        "alias": "DIMENS",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "AUTORIZAC",
+        "type": "esriFieldTypeString",
+        "alias": "AUTORIZAC",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ORIEMAG",
+        "type": "esriFieldTypeString",
+        "alias": "ORIEMAG",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "OPERDIA",
+        "type": "esriFieldTypeString",
+        "alias": "OPERDIA",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "ANTIGUEDAD",
+        "type": "esriFieldTypeDate",
+        "alias": "ANTIGUEDAD",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "CATPIS",
+        "type": "esriFieldTypeString",
+        "alias": "CATPIS",
+        "length": 6,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeString",
+        "alias": "GlobalID",
+        "length": 38,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "COD_PDF",
+        "type": "esriFieldTypeString",
+        "alias": "COD_PDF",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "created_us",
+        "type": "esriFieldTypeString",
+        "alias": "created_us",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "created_da",
+        "type": "esriFieldTypeDate",
+        "alias": "created_da",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "last_edite",
+        "type": "esriFieldTypeString",
+        "alias": "last_edite",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "last_edi_1",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edi_1",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 36,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

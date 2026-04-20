@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T15:48:21.387389+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/COMUNIDADES_NATIVAS",
+    "service_short_name": "COMUNIDADES_NATIVAS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/COMUNIDADES_NATIVAS/FeatureServer",
+    "layer_id": 1,
+    "layer_name": "COMUNIDADES CAMPESINAS",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/COMUNIDADES_NATIVAS/FeatureServer/1",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/COMUNIDADES_NATIVAS/FeatureServer/1",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -81.20600745599995,
+      "ymin": -17.883134944999938,
+      "xmax": -69.04161199099997,
+      "ymax": -2.292350411999962,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "FID",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeDouble",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nom_dpto",
+        "type": "esriFieldTypeString",
+        "alias": "nom_dpto",
+        "length": 25,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nom_prov",
+        "type": "esriFieldTypeString",
+        "alias": "nom_prov",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nom_dist",
+        "type": "esriFieldTypeString",
+        "alias": "nom_dist",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "id_dist",
+        "type": "esriFieldTypeString",
+        "alias": "id_dist",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nom_comuni",
+        "type": "esriFieldTypeString",
+        "alias": "nom_comuni",
+        "length": 250,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "estado",
+        "type": "esriFieldTypeString",
+        "alias": "estado",
+        "length": 25,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "datum_orig",
+        "type": "esriFieldTypeString",
+        "alias": "datum_orig",
+        "length": 6,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "proyeccion",
+        "type": "esriFieldTypeString",
+        "alias": "proyeccion",
+        "length": 20,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_area_sh",
+        "type": "esriFieldTypeDouble",
+        "alias": "st_area(sh",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_length_",
+        "type": "esriFieldTypeDouble",
+        "alias": "st_length(",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "tipo_proce",
+        "type": "esriFieldTypeString",
+        "alias": "tipo_proce",
+        "length": 25,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 4141,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}

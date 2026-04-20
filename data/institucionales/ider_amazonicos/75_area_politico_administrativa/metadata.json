@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "attribution": "© Instituto Geográfico Nacional del Perú (IGN) — Datos obtenidos vía IDEP (https://www.idep.gob.pe)",
+  "generator": {
+    "name": "idep-peru-scraper",
+    "version": "0.1.0"
+  },
+  "downloaded_at": "2026-04-20T16:02:47.197065+00:00",
+  "source": {
+    "folder": "INSTITUCIONALES",
+    "service_name": "INSTITUCIONALES/IDER_AMAZONICOS",
+    "service_short_name": "IDER_AMAZONICOS",
+    "service_type": "FeatureServer",
+    "service_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer",
+    "layer_id": 75,
+    "layer_name": "Área Político Administrativa",
+    "layer_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/75",
+    "source_url": "https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/IDER_AMAZONICOS/FeatureServer/75",
+    "copyright_text": "",
+    "geometry_type": "esriGeometryPolygon",
+    "object_id_field": "OBJECTID_1",
+    "global_id_field": "",
+    "max_record_count": 1000,
+    "min_scale": 0.0,
+    "max_scale": 0.0,
+    "extent": {
+      "xmin": -75.94621158099994,
+      "ymin": -11.44825502699996,
+      "xmax": -70.49456809599997,
+      "ymax": -7.260744350999971,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fields": [
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID_1",
+        "length": null,
+        "nullable": false,
+        "domain": null
+      },
+      {
+        "name": "objectid",
+        "type": "esriFieldTypeDouble",
+        "alias": "objectid",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codcar",
+        "type": "esriFieldTypeString",
+        "alias": "codcar",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "infobj",
+        "type": "esriFieldTypeString",
+        "alias": "infobj",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fuente",
+        "type": "esriFieldTypeString",
+        "alias": "fuente",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecreg",
+        "type": "esriFieldTypeDate",
+        "alias": "fecreg",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autoreg",
+        "type": "esriFieldTypeString",
+        "alias": "autoreg",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "proreg",
+        "type": "esriFieldTypeString",
+        "alias": "proreg",
+        "length": 150,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "fecmod",
+        "type": "esriFieldTypeDate",
+        "alias": "fecmod",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "autormod",
+        "type": "esriFieldTypeString",
+        "alias": "autormod",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codepsg",
+        "type": "esriFieldTypeDouble",
+        "alias": "codepsg",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codapoad",
+        "type": "esriFieldTypeDouble",
+        "alias": "codapoad",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomreg",
+        "type": "esriFieldTypeDouble",
+        "alias": "nomreg",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomdep",
+        "type": "esriFieldTypeDouble",
+        "alias": "nomdep",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nompro",
+        "type": "esriFieldTypeDouble",
+        "alias": "nompro",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomdis",
+        "type": "esriFieldTypeDouble",
+        "alias": "nomdis",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "codubig",
+        "type": "esriFieldTypeDouble",
+        "alias": "codubig",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "leynro",
+        "type": "esriFieldTypeString",
+        "alias": "leynro",
+        "length": 254,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "feccre",
+        "type": "esriFieldTypeDate",
+        "alias": "feccre",
+        "length": 8,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "mapabaseuc",
+        "type": "esriFieldTypeDouble",
+        "alias": "mapabaseuc",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "priaut",
+        "type": "esriFieldTypeDouble",
+        "alias": "priaut",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "nomaut",
+        "type": "esriFieldTypeString",
+        "alias": "nomaut",
+        "length": 100,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "frontera",
+        "type": "esriFieldTypeDouble",
+        "alias": "frontera",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "globalid",
+        "type": "esriFieldTypeString",
+        "alias": "globalid",
+        "length": 38,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_area_sh",
+        "type": "esriFieldTypeDouble",
+        "alias": "st_area_sh",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "st_length_",
+        "type": "esriFieldTypeDouble",
+        "alias": "st_length_",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "class",
+        "type": "esriFieldTypeString",
+        "alias": "class",
+        "length": 50,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STArea()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape.STLength()",
+        "length": null,
+        "nullable": true,
+        "domain": null
+      }
+    ]
+  },
+  "output": {
+    "crs": "EPSG:4326",
+    "feature_count": 17,
+    "pagination_strategy": "offset",
+    "formats": [
+      "geojson",
+      "gpkg"
+    ],
+    "files": {
+      "geojson": "features.geojson",
+      "gpkg": "features.gpkg",
+      "shapefile": null,
+      "csv": null,
+      "flatgeobuf": null,
+      "raw_dir": "_raw"
+    }
+  }
+}
