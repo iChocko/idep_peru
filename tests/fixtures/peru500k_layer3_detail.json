@@ -1,0 +1,29 @@
+{
+  "id": 3,
+  "name": "Volcán",
+  "type": "Feature Layer",
+  "geometryType": "esriGeometryPoint",
+  "description": "Volcanes del territorio peruano",
+  "copyrightText": "© Instituto Geográfico Nacional del Perú",
+  "displayField": "NOMBRE",
+  "minScale": 0,
+  "maxScale": 0,
+  "extent": {
+    "xmin": -81.3,
+    "ymin": -18.3,
+    "xmax": -68.6,
+    "ymax": -0.1,
+    "spatialReference": {"wkid": 4326}
+  },
+  "fields": [
+    {"name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID", "nullable": false},
+    {"name": "NOMBRE", "type": "esriFieldTypeString", "alias": "Nombre", "length": 100, "nullable": true},
+    {"name": "ALTURA_M", "type": "esriFieldTypeDouble", "alias": "Altura (m)", "nullable": true}
+  ],
+  "objectIdField": "OBJECTID",
+  "globalIdField": "",
+  "maxRecordCount": 1000,
+  "supportsPagination": true,
+  "supportedQueryFormats": "JSON, geoJSON",
+  "capabilities": "Query"
+}

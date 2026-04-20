@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "crs": {"type": "name", "properties": {"name": "EPSG:4326"}},
+  "features": [
+    {"type": "Feature", "properties": {"OBJECTID": 1, "NOMBRE": "Misti", "ALTURA_M": 5822}, "geometry": {"type": "Point", "coordinates": [-71.409, -16.294]}},
+    {"type": "Feature", "properties": {"OBJECTID": 2, "NOMBRE": "Sabancaya", "ALTURA_M": 5976}, "geometry": {"type": "Point", "coordinates": [-71.85, -15.78]}},
+    {"type": "Feature", "properties": {"OBJECTID": 3, "NOMBRE": "Ubinas", "ALTURA_M": 5672}, "geometry": {"type": "Point", "coordinates": [-70.903, -16.355]}},
+    {"type": "Feature", "properties": {"OBJECTID": 4, "NOMBRE": "Ticsani", "ALTURA_M": 5408}, "geometry": {"type": "Point", "coordinates": [-70.595, -16.755]}},
+    {"type": "Feature", "properties": {"OBJECTID": 5, "NOMBRE": "Tutupaca", "ALTURA_M": 5815}, "geometry": {"type": "Point", "coordinates": [-70.359, -17.025]}},
+    {"type": "Feature", "properties": {"OBJECTID": 6, "NOMBRE": "Yucamane", "ALTURA_M": 5508}, "geometry": {"type": "Point", "coordinates": [-70.201, -17.185]}},
+    {"type": "Feature", "properties": {"OBJECTID": 7, "NOMBRE": "Chachani", "ALTURA_M": 6057}, "geometry": {"type": "Point", "coordinates": [-71.530, -16.190]}},
+    {"type": "Feature", "properties": {"OBJECTID": 8, "NOMBRE": "Pichu Pichu", "ALTURA_M": 5664}, "geometry": {"type": "Point", "coordinates": [-71.245, -16.443]}},
+    {"type": "Feature", "properties": {"OBJECTID": 9, "NOMBRE": "Huaynaputina", "ALTURA_M": 4800}, "geometry": {"type": "Point", "coordinates": [-70.849, -16.608]}},
+    {"type": "Feature", "properties": {"OBJECTID": 10, "NOMBRE": "Coropuna", "ALTURA_M": 6377}, "geometry": {"type": "Point", "coordinates": [-72.646, -15.517]}},
+    {"type": "Feature", "properties": {"OBJECTID": 11, "NOMBRE": "Ampato", "ALTURA_M": 6288}, "geometry": {"type": "Point", "coordinates": [-71.891, -15.838]}},
+    {"type": "Feature", "properties": {"OBJECTID": 12, "NOMBRE": "Solimana", "ALTURA_M": 6117}, "geometry": {"type": "Point", "coordinates": [-72.891, -15.390]}}
+  ],
+  "exceededTransferLimit": false
+}

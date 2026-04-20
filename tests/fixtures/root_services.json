@@ -1,0 +1,13 @@
+{
+  "currentVersion": 11.2,
+  "folders": [
+    "DATOS_GEOESPACIALES",
+    "IMAGENES",
+    "INSTITUCIONALES",
+    "MAPA_BASE",
+    "PROYECTOS_ESPECIALES",
+    "SERVICIOS_IGN",
+    "Utilities"
+  ],
+  "services": []
+}

@@ -1,0 +1,9 @@
+{
+  "currentVersion": 11.2,
+  "folders": [],
+  "services": [
+    {"name": "DATOS_GEOESPACIALES/PERÚ_500K", "type": "FeatureServer"},
+    {"name": "DATOS_GEOESPACIALES/PERÚ_500K", "type": "MapServer"},
+    {"name": "DATOS_GEOESPACIALES/ExtractPERU100K", "type": "GPServer"}
+  ]
+}

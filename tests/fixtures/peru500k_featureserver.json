@@ -1,0 +1,19 @@
+{
+  "currentVersion": 11.2,
+  "serviceDescription": "Capas vectoriales de Perú a escala 1:500,000",
+  "mapName": "PERÚ_500K",
+  "description": "Publicado por el IGN/IDEP",
+  "copyrightText": "© Instituto Geográfico Nacional del Perú",
+  "supportsPagination": true,
+  "maxRecordCount": 1000,
+  "capabilities": "Query",
+  "supportedExportFormats": "sqlite,filegdb,shapefile,csv,geojson",
+  "spatialReference": {"wkid": 4326, "latestWkid": 4326},
+  "layers": [
+    {"id": 0, "name": "Capital_Provincial", "geometryType": "esriGeometryPoint"},
+    {"id": 1, "name": "Localidad", "geometryType": "esriGeometryPoint"},
+    {"id": 2, "name": "Laguna", "geometryType": "esriGeometryPolygon"},
+    {"id": 3, "name": "Volcán", "geometryType": "esriGeometryPoint"}
+  ],
+  "tables": []
+}
